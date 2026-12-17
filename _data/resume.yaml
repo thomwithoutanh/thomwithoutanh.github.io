@@ -16,14 +16,13 @@ basics:
     region: ""
   profiles: []
 work:
-  - company: "Research & Investigations Officer"
-    position: "Transparency International UK"
+  - company: "Transparency International UK"
+    position: "Research & Investigations Officer"
     website: "https://www.transparency.org.uk/"
     startDate: "2026-08-17"
     endDate: ""
     summary: >
-      Consultancy on environment, land and human rights issues, alongside a period of extended
-      parental leave.
+      Research on corruption in the UK, focusing on money in politics. 
   - company: "Self-employed"
     position: "Independent Consultant"
     website: "https://tomwalker.fyi"
